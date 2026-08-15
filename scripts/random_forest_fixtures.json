@@ -1,0 +1,306 @@
+[
+  {
+    "name": "normal-row-0",
+    "featureNames": [
+      "Region",
+      "Distance to Nearest River (km)",
+      "Is Mining Zone",
+      "Contamination Level",
+      "Contamination Type",
+      "Water Source",
+      "Water Access Score",
+      "Number of Children",
+      "Population",
+      "Average Daily Water Needs (liters)",
+      "Prevalence of Water Borne Diseases",
+      "Accessibility",
+      "Urban/Rural",
+      "Sanitation Facilities Available",
+      "Average Household Income (GHS)",
+      "Education Level (Avg Years)",
+      "Government Intervention Present",
+      "NGO Presence"
+    ],
+    "rawFeatures": [
+      7.0, 10.8, 1.0, 7.02, 8.0, 6.0, 1.6, 12119.0, 37100.0, 742000.0, 0.3, 1.0, 1.0, 0.0,
+      1168.0, 4.9, 0.0, 1.0
+    ],
+    "standardizedFeatures": [
+      -0.12458466594457425, 0.20385551840470179, 2.499275257268435, 2.253038152409239,
+      1.219266816471524, 0.47196664648531333, -1.4601906925330095, 0.9801923918466158,
+      0.8180701339287898, 1.9496199005380763, 1.4087868380309352, -0.7656345755728918,
+      1.1327422578994086, -1.1703282643965742, -1.1831578743437217, -0.9130203920176853,
+      -0.6112498455021267, 2.091971339674974
+    ],
+    "goodQualityScore": 0.056666666666666664,
+    "riskScore": 0.9433333333333334,
+    "predictedLabel": 0,
+    "oodStatus": "in-distribution"
+  },
+  {
+    "name": "normal-row-250",
+    "featureNames": [
+      "Region",
+      "Distance to Nearest River (km)",
+      "Is Mining Zone",
+      "Contamination Level",
+      "Contamination Type",
+      "Water Source",
+      "Water Access Score",
+      "Number of Children",
+      "Population",
+      "Average Daily Water Needs (liters)",
+      "Prevalence of Water Borne Diseases",
+      "Accessibility",
+      "Urban/Rural",
+      "Sanitation Facilities Available",
+      "Average Household Income (GHS)",
+      "Education Level (Avg Years)",
+      "Government Intervention Present",
+      "NGO Presence"
+    ],
+    "rawFeatures": [
+      2.0, 11.4, 0.0, 3.12, 9.0, 3.0, 4.0, 9429.0, 40418.0, 202090.0, 0.191, 2.0, 0.0,
+      1.0, 1704.0, 3.8, 0.0, 0.0
+    ],
+    "standardizedFeatures": [
+      -1.253068958920791, 0.30752843842743516, -0.40011599246292817, 0.19079454803354792,
+      1.653788133817042, -0.5926197741582505, -0.5425531795507568, 0.4003226611955139,
+      1.0472618322656648, -0.510031296979132, 0.2774729052994755, -0.05008824326177787,
+      -0.8828133611386849, 0.8544611203725855, -0.7809891510985868, -1.3356794405908083,
+      -0.6112498455021267, -0.47801802110509223
+    ],
+    "goodQualityScore": 0.97,
+    "riskScore": 0.030000000000000027,
+    "predictedLabel": 1,
+    "oodStatus": "in-distribution"
+  },
+  {
+    "name": "normal-row-499",
+    "featureNames": [
+      "Region",
+      "Distance to Nearest River (km)",
+      "Is Mining Zone",
+      "Contamination Level",
+      "Contamination Type",
+      "Water Source",
+      "Water Access Score",
+      "Number of Children",
+      "Population",
+      "Average Daily Water Needs (liters)",
+      "Prevalence of Water Borne Diseases",
+      "Accessibility",
+      "Urban/Rural",
+      "Sanitation Facilities Available",
+      "Average Household Income (GHS)",
+      "Education Level (Avg Years)",
+      "Government Intervention Present",
+      "NGO Presence"
+    ],
+    "rawFeatures": [
+      5.0, 12.6, 0.0, 4.58, 1.0, 0.0, 9.5, 14373.0, 39528.0, 237168.0, 0.265, 4.0, 0.0,
+      0.0, 1095.0, 11.9, 1.0, 0.0
+    ],
+    "standardizedFeatures": [
+      -0.575978383135061, 0.5148742784729018, -0.40011599246292817, 0.9628139486459864,
+      -1.822382404947103, -1.6572061948018144, 1.5603661210335724, 1.4660758018420001,
+      0.9857848547129768, -0.35022754319329974, 1.0455208963281732, 1.3810044213604502,
+      -0.8828133611386849, -1.1703282643965742, -1.237930853442406, 1.7766280989021868,
+      1.6359922335498094, -0.47801802110509223
+    ],
+    "goodQualityScore": 0.9333333333333333,
+    "riskScore": 0.06666666666666665,
+    "predictedLabel": 1,
+    "oodStatus": "in-distribution"
+  },
+  {
+    "name": "minimum-feature-bounds",
+    "featureNames": [
+      "Region",
+      "Distance to Nearest River (km)",
+      "Is Mining Zone",
+      "Contamination Level",
+      "Contamination Type",
+      "Water Source",
+      "Water Access Score",
+      "Number of Children",
+      "Population",
+      "Average Daily Water Needs (liters)",
+      "Prevalence of Water Borne Diseases",
+      "Accessibility",
+      "Urban/Rural",
+      "Sanitation Facilities Available",
+      "Average Household Income (GHS)",
+      "Education Level (Avg Years)",
+      "Government Intervention Present",
+      "NGO Presence"
+    ],
+    "rawFeatures": [
+      0.0, 0.2, 0.0, 0.01, 0.0, 0.0, 1.0, 51.0, 215.0, 1505.0, 0.0, 0.0, 0.0, 0.0, 513.0,
+      3.0, 0.0, 0.0
+    ],
+    "standardizedFeatures": [
+      -1.7044626761112778, -1.627699401996922, -0.40011599246292817, -1.4537125313532218,
+      -2.256903722292621, -1.6572061948018144, -1.6896000707785728, -1.6212454927249447,
+      -1.7297706717239032, -1.4238301439239731, -1.7049212337070276, -1.481180907884006,
+      -0.8828133611386849, -1.1703282643965742, -1.6746140566675338, -1.6430678395530793,
+      -0.6112498455021267, -0.47801802110509223
+    ],
+    "goodQualityScore": 0.7466666666666667,
+    "riskScore": 0.2533333333333333,
+    "predictedLabel": 0,
+    "oodStatus": "in-distribution"
+  },
+  {
+    "name": "maximum-feature-bounds",
+    "featureNames": [
+      "Region",
+      "Distance to Nearest River (km)",
+      "Is Mining Zone",
+      "Contamination Level",
+      "Contamination Type",
+      "Water Source",
+      "Water Access Score",
+      "Number of Children",
+      "Population",
+      "Average Daily Water Needs (liters)",
+      "Prevalence of Water Borne Diseases",
+      "Accessibility",
+      "Urban/Rural",
+      "Sanitation Facilities Available",
+      "Average Household Income (GHS)",
+      "Education Level (Avg Years)",
+      "Government Intervention Present",
+      "NGO Presence"
+    ],
+    "rawFeatures": [
+      15.0, 19.8, 1.0, 9.33, 9.0, 9.0, 10.0, 19139.0, 49961.0, 980660.0, 0.3, 4.0, 1.0,
+      1.0, 4997.0, 12.0, 1.0, 1.0
+    ],
+    "standardizedFeatures": [
+      1.6809902028173727, 1.7589493187457028, 2.499275257268435, 3.4745209026933033,
+      1.653788133817042, 1.5365530671288772, 1.7515406029048752, 2.4934583803859227,
+      1.7064469971929699, 3.0368758409715872, 1.4087868380309352, 1.3810044213604502,
+      1.1327422578994086, 0.8544611203725855, 1.6897974265996019, 1.8150516487724704,
+      1.6359922335498094, 2.091971339674974
+    ],
+    "goodQualityScore": 0.21,
+    "riskScore": 0.79,
+    "predictedLabel": 0,
+    "oodStatus": "in-distribution"
+  },
+  {
+    "name": "extreme-low",
+    "featureNames": [
+      "Region",
+      "Distance to Nearest River (km)",
+      "Is Mining Zone",
+      "Contamination Level",
+      "Contamination Type",
+      "Water Source",
+      "Water Access Score",
+      "Number of Children",
+      "Population",
+      "Average Daily Water Needs (liters)",
+      "Prevalence of Water Borne Diseases",
+      "Accessibility",
+      "Urban/Rural",
+      "Sanitation Facilities Available",
+      "Average Household Income (GHS)",
+      "Education Level (Avg Years)",
+      "Government Intervention Present",
+      "NGO Presence"
+    ],
+    "rawFeatures": [
+      -27.893774698826945, -36.679257938943515, -2.6211998840243527, -12.369973478182445,
+      -13.217064499371027, -17.87396593326028, -15.504294578053425, -29539.869668784446,
+      -90558.88518950908, -1442008.56427202, -0.6065191682641539, -9.110268333094693,
+      -3.531128871679528, -3.3730282206028344, -7917.30964285017, -13.544364541817785,
+      -3.287919100204385, -2.926853353436362
+    ],
+    "standardizedFeatures": [
+      -8.0, -8.0, -8.0, -8.0, -8.0, -8.000000000000002, -8.0, -8.0, -8.000000000000002,
+      -8.0, -8.0, -8.0, -8.0, -8.0, -8.0, -8.0, -8.0, -8.0
+    ],
+    "goodQualityScore": 0.7466666666666667,
+    "riskScore": 0.2533333333333333,
+    "predictedLabel": 0,
+    "oodStatus": "out-of-distribution"
+  },
+  {
+    "name": "extreme-high",
+    "featureNames": [
+      "Region",
+      "Distance to Nearest River (km)",
+      "Is Mining Zone",
+      "Contamination Level",
+      "Contamination Type",
+      "Water Source",
+      "Water Access Score",
+      "Number of Children",
+      "Population",
+      "Average Daily Water Needs (liters)",
+      "Prevalence of Water Borne Diseases",
+      "Accessibility",
+      "Urban/Rural",
+      "Sanitation Facilities Available",
+      "Average Household Income (GHS)",
+      "Education Level (Avg Years)",
+      "Government Intervention Present",
+      "NGO Presence"
+    ],
+    "rawFeatures": [
+      42.997774698826944, 55.91965793894351, 2.8971998840243525, 17.888333478182446,
+      23.605064499371025, 27.213965933260276, 26.342294578053426, 44683.69766878444,
+      141072.54118950907, 2070099.17227202, 0.9350511682641539, 13.250268333094693,
+      4.407128871679528, 4.529028220602834, 13407.07364285017, 28.096764541817784,
+      3.8319191002043853, 3.2988533534363618
+    ],
+    "standardizedFeatures": [
+      8.0, 8.0, 8.0, 8.0, 8.0, 7.999999999999999, 8.0, 8.0, 7.999999999999999, 8.0, 8.0,
+      8.0, 7.999999999999999, 8.0, 8.0, 8.0, 8.0, 8.0
+    ],
+    "goodQualityScore": 0.21,
+    "riskScore": 0.79,
+    "predictedLabel": 0,
+    "oodStatus": "out-of-distribution"
+  },
+  {
+    "name": "near-threshold-row-44",
+    "featureNames": [
+      "Region",
+      "Distance to Nearest River (km)",
+      "Is Mining Zone",
+      "Contamination Level",
+      "Contamination Type",
+      "Water Source",
+      "Water Access Score",
+      "Number of Children",
+      "Population",
+      "Average Daily Water Needs (liters)",
+      "Prevalence of Water Borne Diseases",
+      "Accessibility",
+      "Urban/Rural",
+      "Sanitation Facilities Available",
+      "Average Household Income (GHS)",
+      "Education Level (Avg Years)",
+      "Government Intervention Present",
+      "NGO Presence"
+    ],
+    "rawFeatures": [
+      6.0, 3.5, 0.0, 4.81, 2.0, 7.0, 3.1, 1346.0, 4669.0, 56028.0, 0.049, 0.0, 0.0, 0.0,
+      4880.0, 11.6, 0.0, 1.0
+    ],
+    "standardizedFeatures": [
+      -0.3502815245398176, -1.0574983418718882, -0.40011599246292817, 1.084433443263014,
+      -1.3878610876015849, 0.8268287866998346, -0.8866672469191016, -1.3420888751810127,
+      -1.4221094829377545, -1.1754414083157594, -1.1963489153231603, -1.481180907884006,
+      -0.8828133611386849, -1.1703282643965742, 1.602010597085272, 1.6613574492913348,
+      -0.6112498455021267, 2.091971339674974
+    ],
+    "goodQualityScore": 0.8033333333333333,
+    "riskScore": 0.19666666666666666,
+    "predictedLabel": 1,
+    "oodStatus": "in-distribution"
+  }
+]

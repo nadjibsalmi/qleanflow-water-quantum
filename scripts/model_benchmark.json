@@ -1,0 +1,123 @@
+{
+  "dataset": "data/ghana_water_quality_data.csv",
+  "validationProtocol": "StratifiedGroupKFold(n_splits=5, shuffle=True, random_state=42)",
+  "groupColumn": "Community",
+  "targetColumn": "Water Quality",
+  "seed": 42,
+  "selectedModel": "randomForest",
+  "selectionRationale": "Random forest leads on accuracy, balanced accuracy, recall, F1, ROC-AUC, MCC, and false-negative count. Gradient boosting leads only on PR-AUC.",
+  "models": {
+    "majority": {
+      "accuracy": 0.746,
+      "balancedAccuracy": 0.5,
+      "precisionRisk": 0.746,
+      "recallRisk": 1.0,
+      "f1Risk": 0.854524627720504,
+      "rocAuc": 0.5,
+      "prAuc": 0.746,
+      "falseNegatives": 0,
+      "falsePositives": 127,
+      "mcc": 0.0,
+      "confusionMatrix": [
+        [0, 127],
+        [0, 373]
+      ]
+    },
+    "logisticRegression": {
+      "accuracy": 0.8,
+      "balancedAccuracy": 0.6764053957062337,
+      "precisionRisk": 0.8257756563245824,
+      "recallRisk": 0.9276139410187667,
+      "f1Risk": 0.8737373737373737,
+      "rocAuc": 0.8062105507589032,
+      "prAuc": 0.9140168619182959,
+      "falseNegatives": 27,
+      "falsePositives": 73,
+      "mcc": 0.4168200639359105,
+      "confusionMatrix": [
+        [54, 73],
+        [27, 346]
+      ]
+    },
+    "linearSvm": {
+      "accuracy": 0.81,
+      "balancedAccuracy": 0.6857043338751556,
+      "precisionRisk": 0.8293838862559242,
+      "recallRisk": 0.938337801608579,
+      "f1Risk": 0.8805031446540881,
+      "rocAuc": 0.810453653078888,
+      "prAuc": 0.91741850207158,
+      "falseNegatives": 23,
+      "falsePositives": 72,
+      "mcc": 0.44555855255781157,
+      "confusionMatrix": [
+        [55, 72],
+        [23, 350]
+      ]
+    },
+    "randomForest": {
+      "accuracy": 0.894,
+      "balancedAccuracy": 0.8069177344789006,
+      "precisionRisk": 0.8864734299516909,
+      "recallRisk": 0.9839142091152815,
+      "f1Risk": 0.9326556543837357,
+      "rocAuc": 0.8762850689240252,
+      "prAuc": 0.9201193359885442,
+      "falseNegatives": 6,
+      "falsePositives": 47,
+      "mcc": 0.7080417383181743,
+      "confusionMatrix": [
+        [80, 47],
+        [6, 367]
+      ]
+    },
+    "gradientBoosting": {
+      "accuracy": 0.882,
+      "balancedAccuracy": 0.7988748390365413,
+      "precisionRisk": 0.8848039215686274,
+      "recallRisk": 0.967828418230563,
+      "f1Risk": 0.9244558258642765,
+      "rocAuc": 0.8670283506786853,
+      "prAuc": 0.928819048360735,
+      "falseNegatives": 12,
+      "falsePositives": 47,
+      "mcc": 0.6715086819703583,
+      "confusionMatrix": [
+        [80, 47],
+        [12, 361]
+      ]
+    },
+    "rbfSvm": {
+      "accuracy": 0.8,
+      "balancedAccuracy": 0.642650566802474,
+      "precisionRisk": 0.8067415730337079,
+      "recallRisk": 0.9624664879356568,
+      "f1Risk": 0.8777506112469438,
+      "rocAuc": 0.8084904266323278,
+      "prAuc": 0.9141839831129552,
+      "falseNegatives": 14,
+      "falsePositives": 86,
+      "mcc": 0.3969158331144664,
+      "confusionMatrix": [
+        [41, 86],
+        [14, 359]
+      ]
+    },
+    "qsvc": {
+      "accuracy": 0.786,
+      "balancedAccuracy": 0.591722783981761,
+      "precisionRisk": 0.7829787234042553,
+      "recallRisk": 0.9865951742627346,
+      "f1Risk": 0.8730723606168446,
+      "rocAuc": 0.7418462772582382,
+      "prAuc": 0.8740585138042628,
+      "falseNegatives": 5,
+      "falsePositives": 102,
+      "mcc": 0.33624353568655163,
+      "confusionMatrix": [
+        [25, 102],
+        [5, 368]
+      ]
+    }
+  }
+}
